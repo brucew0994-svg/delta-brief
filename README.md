@@ -1,23 +1,15 @@
 # Delta Brief · 只看变化
 
-> 少看新闻，只看变化。A lightweight tech-news reader that puts changes first.
+> 少看新闻，只看变化。A lightweight reader for real tech releases.
 
-同一个事件已看过？先收起来。数据更新后，它才重新进「只看新变化」。
+**[打开在线版](https://brucew0994-svg.github.io/delta-brief/)**
 
-## 30 秒试玩
+从 GitHub 官方发布记录获取 Codex、Ollama、llama.cpp、Rust、uv、Bun、Deno 和 Kubernetes 的最新正式版。点击原文查看完整变更。
 
-1. 双击 `index.html`，不需要账号、安装或 API key。
-2. 添加关注词「API」，把价格新闻标为已读，再点「只看新变化」。
-3. 点「模拟后续」：同一条新闻重新出现，标着「有更新」。试着比较降价前后的费用。
+- 按关注词和类别筛选，收藏，标为已读。
+- 同一个项目发了新版本后，会重新出现在「只看新变化」。
+- 无需登录或 API key。浏览器直接读取 GitHub，最多缓存 15 分钟；限流时提示并保留上次结果。
+- 这是项目发布雷达，不是全量新闻或模型价格追踪器；没有后台推送。关注与已读只保存在当前浏览器。
 
-示例公司、价格和公告都是虚构的。这个版本包含关注词、搜索、分类、收藏、已读和内容更新识别，不会自动抓取新闻，也不会推送通知。偏好仅存在当前浏览器。
+要改数据源，编辑 app.js 里的 projects 数组。
 
-## 接入自己的内容
-
-把 `demo-data.js` 中的示例项换成自己的文章。持续跟踪的同一事件，保留同一个 `url` 作为标识；修改标题、摘要或影响说明即可标记更新。真实来源链接需要替换演示页的来源说明。
-
-## 放到 GitHub Pages
-
-把本目录的文件放到仓库根目录。在 Settings → Pages 中选择 Deploy from a branch，然后选默认分支和 /(root)。把生成的演示链接贴到 README 第一屏，并录一段「已读 → 价格变化 → 重新出现」的 15 秒 GIF。
-
-建议仓库主题：`tech-news`、`news-reader`、`javascript`、`github-pages`。欢迎通过 Issues 反馈：你最想追哪个话题？什么变化值得把它重新显示出来？
